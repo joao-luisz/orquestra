@@ -19,6 +19,11 @@ jobs:
           else
             cp -a /tmp/extract/. .
           fi
+          for f in .github/workflows/*.yml .github/workflows/*.yaml; do
+            [ -e "$f" ] || continue
+            [ "$f" = ".github/workflows/extrair-zip.yml" ] && continue
+            mv "$f" "$(basename "$f").txt"
+          done
           rm -rf orquestra.zip .github/workflows/extrair-zip.yml
           find . -name __pycache__ -type d -prune -exec rm -rf {} + || true
           git config user.name "github-actions[bot]"
