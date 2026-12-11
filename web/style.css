@@ -1,0 +1,5 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#0f1420;color:#e8ecf4}header{padding:28px 5vw;background:linear-gradient(120deg,#123,#1b3a5c)}
+main,section#login{padding:16px 5vw}section{background:#171f2e;border-radius:14px;margin:16px 0;padding:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.card{background:#1d2940;border-radius:12px;padding:16px}
+.card b{font-size:28px;display:block}input,button{padding:10px;border-radius:8px;border:1px solid #355}button{background:#2f7cf6;color:#fff;cursor:pointer}
+pre{white-space:pre-wrap;background:#0c111c;padding:12px;border-radius:10px;overflow:auto}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #2a3752;text-align:left}

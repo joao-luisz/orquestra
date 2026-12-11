@@ -1,0 +1,2 @@
+# Referências (padrões públicos, sem afiliação/cópia)
+Ontologia/ações governadas (padrão tipo Palantir), process mining DFG/variantes/conformidade (padrão tipo Celonis/OCEL), automação por regras/workflows (padrão tipo UiPath/Power Automate), RAG com citações e agentes com aprovação humana (padrão tipo LangGraph), qualidade de dados com score (padrão tipo dbt tests). Implementação própria, stdlib.

@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orquestra — Inteligência Operacional</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><h1>Orquestra</h1><p>Dados · Processos · Automação · IA · Desenvolvimento</p></header>
+<section id="login"><h2>Entrar</h2><input id="u" value="admin"><input id="p" type="password" value="admin12345">
+<button onclick="login()">Entrar</button><span id="loginmsg"></span></section>
+<main id="app" hidden>
+<div class="cards" id="cards"></div>
+<section><h2>Processo descoberto — gargalos</h2><div id="bottlenecks"></div><canvas id="chart" width="900" height="220"></canvas></section>
+<section><h2>Qualidade & conformidade</h2><pre id="quality"></pre></section>
+<section><h2>IA local (RAG com fontes)</h2><input id="q" placeholder="Pergunte à base de documentos" size="50">
+<button onclick="rag()">Perguntar</button><pre id="ragout"></pre>
+<button onclick="agent()">Agente: propor ação no gargalo</button><pre id="agentout"></pre></section>
+<section><h2>Ações governadas</h2><div id="actions"></div></section>
+<section><h2>Simulação TO-BE / ROI</h2><button onclick="sim()">Simular redução de 30%</button><pre id="simout"></pre></section>
+<section><h2>Auditoria</h2><pre id="audit"></pre></section>
+</main><script src="/app.js"></script></body></html>

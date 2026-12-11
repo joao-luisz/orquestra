@@ -1,0 +1,6 @@
+services:
+  orquestra:
+    build: .
+    ports: ["8765:8765"]
+    volumes: ["orquestra-data:/data"]
+volumes: {orquestra-data: {}}

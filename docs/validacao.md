@@ -1,0 +1,4 @@
+# Validação (executada)
+- 16 testes (14 domínio + 2 API/frontend) passando: auth/RBAC, ingestão hostil NaN/inf/duplicado/idempotência, CSV, loop plantado recuperado, gargalo plantado (Validar documentos→Análise), conformidade, DQ, regras idempotentes, workflow sucesso/falha, agente bloqueado sem aprovação, payload adulterado rejeitado, RAG cita e admite não saber, simulação determinística, auditoria adulterada detectada, persistência SQLite, fluxo API completo 401/404/409.
+- Demo seed 7: 800 casos, 4.881 eventos sintéticos rotulados, mediana 20,1h, custo/caso R$135,99, FPY 65,6%, fitness conformidade 93,6% (51 violações plantadas), DQ 94,9.
+Limitações: dados sintéticos provam o motor, não resultado real; batch local sem conectores enterprise; RAG extrativo TF-IDF (sem LLM); aplicação de ação é simulada por desenho; timestamp único = tempo entre eventos; simulação não-causal.

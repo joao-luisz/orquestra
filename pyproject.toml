@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "orquestra"
+version = "1.0.0"
+description = "Plataforma local de inteligência operacional: dados, processos, automação, IA e desenvolvimento"
+requires-python = ">=3.10"
+dependencies = []
+[project.scripts]
+orquestra = "orquestra.cli:main"
